@@ -11,7 +11,7 @@ linked list is create using the pointers,stuct data type.The struct is the main 
 
 # singley linked list creation
 
-singley linked list is uni-directional it has only one directional pointer 
+singley linked list is uni-directional .It has only one directional pointer ,and the end of the pointer is point to NULL.
 
 
 ```text
