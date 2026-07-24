@@ -5,9 +5,9 @@
 linked list is create using the pointers,stuct data type.The struct is the main creation part in linked list,struct is used to create the node these node are linked to form a linked list ,pointing one node to another to form a linked list.
 
 ## there are three type of linked list:
--singley linked list
--doubley linked list
--circular linked list
+- singley linked list
+- doubley linked list
+- circular linked list
 
 # singley linked list creation
 
