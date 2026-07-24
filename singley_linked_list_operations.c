@@ -1,6 +1,15 @@
 #include<stdio.h>
 #include<stdlib.h>
-struct node *get_node();//forward decleratio
+struct node *get_node();//Forward decleration
+struct node *create_linked_list(struct node *head);//Forward decleration
+void printing_linked_list(struct node *head);//Forward decleration
+struct node *inserction_head(struct node *head);// Forward declaration
+struct node *inserction_tail(struct node *head);// Forward declaration
+struct node *inserction_any(struct node *head);// Forward declaration
+struct node *delete_head(struct node *head);// Forward declaration
+struct node *delete_tail(struct node *head);// Forward declaration
+struct node *delete_any(struct node *head);// Forward declaration
+int dummy();//Forward decleration
 
 //node
 struct node{
@@ -62,7 +71,45 @@ void printing_linked_list(struct node *head){
     }
     printf("\n");
 }
-
+//inserction at any position
+struct node *inserction_any(struct node *head){
+    struct node *temp=head;
+    struct node *newnode=get_node();
+    printf("Enter the position at which you want to insert a new node\n");
+    int position;
+    scanf("%d",&position);
+    for(int i=1;i<position-1;i++){
+        temp=temp->next;
+    }
+    printf("Enter data for node : ");
+    scanf("%d",&newnode->data);
+    temp->next=newnode;
+    newnode->next=temp->next->next;
+    head=newnode;
+    return head;
+}
+// inserction at head
+struct node *inserction_head(struct node *head){
+    struct node *temp=head;
+    struct node *newnode=get_node();
+    printf("Enter data for node : ");
+    scanf("%d",&newnode->data);
+    newnode->next=temp;
+    head=newnode;
+    return head;
+}
+//inserction at tail
+struct node *inserction_tail(struct node *head){
+    struct node *temp=head;
+    struct node *newnode=get_node();
+    printf("Enter data for node : ");
+    scanf("%d",&newnode->data);
+    while(temp->next!=NULL){
+        temp=temp->next;
+    }
+    temp->next=newnode;
+    return head;
+}
 int main{
     struct node *head=NULL,*temp=NULL,*newnode;
     int option;
