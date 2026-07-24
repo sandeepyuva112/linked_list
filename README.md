@@ -14,11 +14,11 @@ linked list is create using the pointers,stuct data type.The struct is the main 
 singley linked list is uni-directional it has only one directional pointer 
 
 
-'''text
+```text
 
 node 1                 node 2             node 3             node 4
 +-------------+      +-------------+    +--------------+    +--------------+
 |date |address|  --> |data |address| -->|data |address | -->|data | address -->NULL
 +-------------+      +-------------+    +--------------+    +--------------+
 
-'''
+```
